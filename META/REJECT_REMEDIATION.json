@@ -1,0 +1,19 @@
+{
+  "reject_id": "ADVEI-D-26-14033",
+  "remediation": "ADVEI transfer: IJGGC host; deepen local calibration + audit on CO2StoP; TRL 5 package",
+  "host": "International Journal of Greenhouse Gas Control",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "ms": "CO2-Conformal-REALDATA-manuscript.docx",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "trl": 5,
+  "repo": "https://github.com/parsasohrab1/articles-CO2Store"
+}
